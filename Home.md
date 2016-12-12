@@ -6,3 +6,13 @@ This project is to create a plugin for Plex Media Server to allow users with a p
 [[Preferences|Preferences]]  
 [[External Playback|External Playback]]  
  
+## Supported Plex Media Servers
+
+The following are Plex Media Servers that are known to work (though others should work and simply haven't been tested)
+* Windows
+
+## Supported Plex Clients
+
+The following clients are known to work.
+* Plex Web
+* Plex for Android
