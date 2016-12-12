@@ -2,3 +2,4 @@ This project is to create a plugin for Plex Media Server to allow users with a p
 
 ## How To Use
 [Installation](Installation)
+[[Login|Login]]
