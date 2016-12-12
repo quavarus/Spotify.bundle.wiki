@@ -16,3 +16,9 @@ The following are Plex Media Servers that are known to work (though others shoul
 The following clients are known to work.
 * Plex Web
 * Plex for Android
+
+## Troubleshooting
+
+If you have issues try the following
+* Uncheck **Enable Library Mode** in Preferences
+* Turn on **Transcode All** in Preferences
