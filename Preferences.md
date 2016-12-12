@@ -1,3 +1,7 @@
 There are a number of options available to adjust your experience. You can find these preferences inside the Spotify channel.
 
 * **Username and Password** - The login credentials for your Spotify account. See [[Login|Login]] for more details.
+* **Library Refresh Interval** - The plugin keeps a list of the artists, albums, and tracks saved in your Spotify library. This setting determines how often the list updated. (Default: 5 Minutes)
+* **Streaming Port** - The plugin exposes a url where a track can be streamed from. For playback to work on clients outside your LAN you may need to setup port forwarding to this port. You can find more information about external playback [[here.|External Playback]] (Default: 8090)
+* **Enable Library Mode** - Library Mode turns on some tweaks that allow the plugin to behave more like a Plex Library on some clients. If something does not work correctly you can try turning this off. (Default: checked)
+* **Transcode All** - The plugin streams audio tracks as wav audio. Typically Plex is smart enough to realize when a client does not support wav and will transcode the audio to a usable format. Turning this on will force everything to be transcoded to mp3. It can also be used to make a track available for external playback. You can find more information about external playback [[here.|External Playback]] If playback does not work for you try turning this on. (Default: unchecked)
