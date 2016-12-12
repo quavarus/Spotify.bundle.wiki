@@ -4,3 +4,4 @@ This project is to create a plugin for Plex Media Server to allow users with a p
 [Installation](Installation)  
 [[Login|Login]]  
 [[Preferences|Preferences]]
+[[External Playback|External Playback]]
