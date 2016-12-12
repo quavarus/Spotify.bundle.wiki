@@ -2,3 +2,4 @@
 * How To Use
  * [[Installation|Installation]]
  * [[Login|Login]]
+* [[Preferences|Preferences]]
