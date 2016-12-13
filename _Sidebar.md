@@ -1,5 +1,5 @@
 * [[Home|Home]]
-* How To Use
+* [[How To Use|Home#how-to-use]]
  * [[Installation|Installation]]
  * [[Login|Login]]
  * [[Preferences|Preferences]]
