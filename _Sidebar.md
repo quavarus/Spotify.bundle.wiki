@@ -4,4 +4,4 @@
  * [[Login|Login]]
  * [[Preferences|Preferences]]
  * [[External Playback|External Playback]]
-* [Supported Plex Media Servers](#supported-plex-media-servers)
+* [[Supported Plex Media Servers|Home#supported-plex-media-servers]]
