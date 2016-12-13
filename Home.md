@@ -15,6 +15,7 @@ The following are Plex Media Servers that are known to work (though others shoul
 
 The following clients are known to work.
 * Plex Web
+* Plex Media Player (Mac/Windows)
 * Plex for Android
 
 ## Troubleshooting
